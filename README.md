@@ -150,4 +150,4 @@ Built a Tableau dashboard showing response rates, campaign acceptance comparison
 
 ## Presentation
 
-The results and recommendations are summarized in an [15-slide presentation (PDF)](./fraud-detection-system.pdf).
+The results and recommendations are summarized in an [15-slide presentation (PDF)](./fraud-detection-system-presentation.pdf).
