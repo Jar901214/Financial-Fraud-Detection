@@ -27,7 +27,12 @@ The project aims to analyze patterns and anomalies in transaction data, the syst
 ## Repository Structure
 
 ```
-****
+├── README.md
+├── fraud-detection-system-presentation.pdf
+├── fraud-detection-system-sql.sql
+├── fraud-detection-system-python.ipynb
+└── fraud-detection-system-modifieddata-excel.xlsx
+└── fraud-detection-system-tableau.twbx
 
 ```
 
