@@ -356,9 +356,8 @@ Non-Normal Numerical Data: amt and city_pop are not normally distributed and con
 Weak Linear Correlations: Numerical features have weak linear correlations, suggesting that linear models might not capture complex relationships without feature transformations.
 ```
 
-```
 *Full Python notebook: [`fraud-detection-system-python.ipynb`](./fraud-detection-system-python.ipynb)*
-```
+
 
 ## Visualization (Tableau)
 
